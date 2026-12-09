@@ -12,4 +12,10 @@
     <ProjectReference Include="..\TechService.Models\TechService.Models.csproj" />
     <ProjectReference Include="..\TechService.DataStructures\TechService.DataStructures.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <None Update="Data\raw_tickets.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
