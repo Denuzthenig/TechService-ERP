@@ -1,0 +1,20 @@
+Иван Петров;0888123456;ivan.petrov@abv.bg;Lenovo ThinkPad T14;SN-2026-8492;Не зарежда батерията;High
+Мария Георгиева;0899765432;maria.georgieva@gmail.com;HP EliteBook 840;SN-2026-1034;Счупен екран;Urgent
+Георги Иванов;+359877112233;g.ivanov@mail.bg;Dell XPS 13;SN-2026-2201;Прегрява и се изключва;Medium
+Елена Димитрова;0898445566;elena.d@yahoo.com;Asus ZenBook 14;SN-2026-3317;Не работи клавиатурата;Low
+Петър Стоянов;0887990011;p.stoyanov@abv.bg;Acer Aspire 5;SN-2026-4420;Бавна работа, нужен SSD;Medium
+Николай Колев;0888123456;nikolay.kolev@gmail.com;Lenovo IdeaPad 3;SN-2026-5583;Не се включва;High
+Десислава Тодорова;0899112233;desi.todorova@abv.bg;Apple MacBook Air M2;SN-2026-6612;Разлята течност върху клавиатурата
+Стефан Николов;0878556677;stefan.nikolov@gmail;MSI Katana 15;SN-2026-7704;Шумен вентилатор;Medium
+Ралица Петкова;+359898334455;ralitsa.p@mail.bg;Samsung Galaxy Book3;SN-2026-8815;Изтощена батерия;Low
+Христо Ангелов;0888667788;hristo.angelov@abv.bg;HP Pavilion 15;SN-2026-9926;Счупена панта;Medium
+Виктория Маринова;0899223344;viktoria.m@gmail.com;Dell Inspiron 15;SN-2026-1157;Не работи Wi-Fi;High
+Димитър Василев;0812345678;dimitar.vasilev@abv.bg;Lenovo Legion 5;SN-2026-2268;Артефакти по екрана;High
+Анна Иванова;0887334455;anna.ivanova@yahoo.com;Asus ROG Strix G15;SN-2026-3379;Не зарежда;Urgent
+Калоян Петров;0898778899;kaloyan.p@gmail.com;Acer Nitro 5;SN-2026-4480;Прегрява при игри;Medium
+Йордан Христов;0888445566;yordan.hristov@abv.bg;HP ProBook 450;SN-2025-5591;Не работи тъчпадът;Low
+Силвия Колева;0899556677;silvia.koleva@mail.bg;Lenovo ThinkPad E14;SN-2026-6602;Счупен USB порт;Medium
+Борислав Димов;+359887889900;borislav.dimov@gmail.com;Dell Latitude 5420;SN-2026-7713;Синьо съобщение за грешка (BSOD);High
+Габриела Стоянова;0878112244;gabriela.s@abv.bg;Apple MacBook Pro 14;SN-2026-8824;Не работи камерата;Critical
+Мартин Тодоров;0898990022;martin.todorov@abv.bg;Asus VivoBook 15;SN-2026-9935;Инсталиране на Windows;Low
+Теодора Николова;0887221133;teodora.n@gmail.com;Huawei MateBook D15;SN-2026-1046;Не се чува звук;Medium
